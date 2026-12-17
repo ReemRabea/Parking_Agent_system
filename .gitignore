@@ -10,3 +10,4 @@ pyrefly.toml
 Thumbs.db
 ~$*.docx
 ~$*.pptx
+deliverables/*.zip

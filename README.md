@@ -38,7 +38,7 @@ Agent Project/
 |-- pso_optimizer.py           # Part 5: Particle Swarm Optimization (PSO) for space allocation
 |-- pso_convergence.csv        # Part 5: 50-iteration swarm convergence data
 |
-|-- deliverables/              # Group report, presentation slides, and result figures
+|-- deliverables/              # Group report, presentation slides, demo video (Demo_video.mp4), and result figures
 |
 +-- Batch Runners:
     |-- run_gui.bat            # Launch the 2D Pygame simulation
