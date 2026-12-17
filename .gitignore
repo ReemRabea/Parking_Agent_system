@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+pyrefly.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
